@@ -6,7 +6,7 @@ from datetime import datetime
 
 class FolderSnapshot:
 
-    def __init__(selff, folder):
+    def __init__(self, folder):
         self.folder = Path(folder)
         self.snapshot_file = self.folder / ".snapshot.json"
 
